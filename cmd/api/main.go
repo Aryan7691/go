@@ -1,6 +1,6 @@
 package main
 
-fucn main(){
+func main(){
   
 	cfg := config{
 		addr: "localhost:8080",
